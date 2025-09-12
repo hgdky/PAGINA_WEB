@@ -8,7 +8,7 @@ on:
     branches: [ main ]
 
 permissions:
-  contents: write   # importante: permiso para push
+  contents: write
 
 jobs:
   build:
@@ -20,20 +20,19 @@ jobs:
           fetch-depth: 0
           persist-credentials: true
 
-      - name: Configurar Python
+      - name: Setup Python
         uses: actions/setup-python@v4
-        with:
-          python-version: '3.x'
+        with: python-version: '3.x'
 
-      - name: Instalar dependencias
+      - name: Install deps
         run: pip install requests beautifulsoup4
 
-      - name: Ejecutar scraper
+      - name: Run scraper
         run: python scraper.py
 
-      - name: Mostrar archivos generados (debug)
+      - name: Show generated
         run: |
-          echo "=== root files ==="
+          echo "=== root ==="
           ls -la
           echo "=== articles ==="
           ls -la articles || true
@@ -42,10 +41,10 @@ jobs:
           echo "=== data ==="
           ls -la data || true
 
-      - name: Commit changes
+      - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
-          git commit -m "Actualización automática (scraper)" || echo "Sin cambios para commitear"
+          git commit -m "Auto: actualizar noticias" || echo "Sin cambios"
           git push
