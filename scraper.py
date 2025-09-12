@@ -178,6 +178,15 @@ h1 {{ color: #d32f2f; }}
 {portada_local_tag}
 <hr>
 {parrafos_html}
+
+<iframe 
+  src="https://rpp.pe/lima/actualidad/temblor-en-lima-asi-se-sintio-el-fuerte-sismo-de-magnitud-61-en-diferentes-partes-de-la-capital-noticia-1641003"
+  width="560"
+  height="315"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
 </body>
 </html>"""
 
