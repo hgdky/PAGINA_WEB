@@ -1,30 +1,51 @@
-
 name: Actualizar RPP
 
 on:
   schedule:
-    - cron: "*/10 * * * *"   # corre cada 10 minutos
-  workflow_dispatch:         # permite lanzarlo manual
+    - cron: "*/10 * * * *"
+  workflow_dispatch:
   push:
     branches: [ main ]
+
+permissions:
+  contents: write   # importante: permiso para push
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v3
+      - name: Checkout
+        uses: actions/checkout@v3
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+
       - name: Configurar Python
         uses: actions/setup-python@v4
         with:
           python-version: '3.x'
+
       - name: Instalar dependencias
         run: pip install requests beautifulsoup4
+
       - name: Ejecutar scraper
         run: python scraper.py
-      - name: Subir cambios
+
+      - name: Mostrar archivos generados (debug)
         run: |
-          git config user.name "GitHub Actions"
-          git config user.email "actions@github.com"
-          git add index.html
-          git commit -m "Actualización automática" || echo "Sin cambios"
+          echo "=== root files ==="
+          ls -la
+          echo "=== articles ==="
+          ls -la articles || true
+          echo "=== thumbs ==="
+          ls -la thumbs || true
+          echo "=== data ==="
+          ls -la data || true
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Actualización automática (scraper)" || echo "Sin cambios para commitear"
           git push
