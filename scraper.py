@@ -170,7 +170,7 @@ def generate_index(history):
     </div>
     <script>
     (function(){
-      const list = document.getElementById('slides');
+      
       const up = document.getElementById('up'), down = document.getElementById('down');
       const itemH = (()=>{const it=list.querySelector('.slide-item'); return it?it.offsetHeight:120})();
       let index=0;
