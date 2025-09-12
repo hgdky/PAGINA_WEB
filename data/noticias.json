@@ -1,5 +1,95 @@
 [
   {
+    "id": "4aee0d0e406a2e1b51617dd939748a5d",
+    "url": "https://rpp.pe/lima/accidentes/via-de-evitamiento-al-menos-dos-muertos-tras-choque-de-bus-con-valla-metalica-noticia-1654645",
+    "titulo": "Fatal accidente en la Vía de Evitamiento: al menos dos muertos tras choque de bus con valla metálica",
+    "fecha": "2025-09-11T08:33:30-05:00",
+    "categoria": "Sin categoría",
+    "file": "./articles/noticia_20250912134447_4aee0d0e406a2e1b51617dd939748a5d.html",
+    "thumb": "./thumbs/9b3296d73d7ff13d45c27a705d8b7e6f.webp"
+  },
+  {
+    "id": "6eb43c2e4e31a4fa07ebfc290e6f0ad6",
+    "url": "https://rpp.pe/lima/actualidad/consultora-de-eeuu-advirtio-alto-indice-de-criticidad-de-locomotoras-y-vagones-donados-para-el-tren-lima-chosica-dice-mtc-noticia-1654612",
+    "titulo": "Consultora de EE.UU. advirtió alto índice de criticidad de locomotoras y vagones donados para el tren Lima-Chosica, dice MTC",
+    "fecha": "2025-09-11T10:30:49-05:00",
+    "categoria": "Sin categoría",
+    "file": "./articles/noticia_20250912134446_6eb43c2e4e31a4fa07ebfc290e6f0ad6.html",
+    "thumb": "./thumbs/6e67ec5e883c08fd095618f6b320d5d0.webp"
+  },
+  {
+    "id": "9a1182dce64b522872daafda07006f10",
+    "url": "https://rpp.pe/lima/actualidad/el-mtc-sigue-mintiendo-mml-rechaza-afirmaciones-sobre-el-estado-de-vagones-donados-para-el-tren-lima-chosica-noticia-1654653",
+    "titulo": "\"El MTC sigue mintiendo\": MML rechaza afirmaciones sobre el estado de vagones donados para el tren Lima-Chosica",
+    "fecha": "2025-09-11T10:56:58-05:00",
+    "categoria": "Sin categoría",
+    "file": "./articles/noticia_20250912134445_9a1182dce64b522872daafda07006f10.html",
+    "thumb": "./thumbs/2dbbbd53507607794ed53607ddea4cc0.webp"
+  },
+  {
+    "id": "290bf7b432d3c80d6ba8240830ad9b2b",
+    "url": "https://rpp.pe/lima/actualidad/estudiantes-toman-sede-de-san-marcos-como-medida-de-protesta-y-universidad-suspende-examen-de-admision-noticia-1654610",
+    "titulo": "Estudiantes toman sede de San Marcos como medida de protesta y universidad suspendió examen de admisión 2026-I",
+    "fecha": "2025-09-11T11:00:48-05:00",
+    "categoria": "Sin categoría",
+    "file": "./articles/noticia_20250912134443_290bf7b432d3c80d6ba8240830ad9b2b.html",
+    "thumb": "./thumbs/c9ee9572569b56a50b3b8af4d8188c0d.webp"
+  },
+  {
+    "id": "a019f2e4d543415b820d3044d0d1aba1",
+    "url": "https://rpp.pe/lima/actualidad/lima-amanecio-con-lluvia-y-frio-pero-senamhi-pronostica-brillo-solar-para-los-proximos-dias-noticia-1654634",
+    "titulo": "Lima de contrastes: ciudad amaneció con lluvia y frío, pero Senamhi pronostica brillo solar para los próximos días",
+    "fecha": "2025-09-11T11:00:53-05:00",
+    "categoria": "Sin categoría",
+    "file": "./articles/noticia_20250912134442_a019f2e4d543415b820d3044d0d1aba1.html",
+    "thumb": "./thumbs/f9f7ddf7533aaa0e7af857057f0f82ea.webp"
+  },
+  {
+    "id": "4d4ce70af47d60fa9a5fdc5e6b2ca1cb",
+    "url": "https://rpp.pe/lima/policiales/ate-pnp-intervino-a-los-tercos-de-ate-extorsionadores-de-transportistas-noticia-1654710",
+    "titulo": "PNP capturó a 'Los Tercos de Ate': sujetos extorsionaban a transportistas en Ate",
+    "fecha": "2025-09-11T15:19:41-05:00",
+    "categoria": "Sin categoría",
+    "file": "./articles/noticia_20250912134441_4d4ce70af47d60fa9a5fdc5e6b2ca1cb.html",
+    "thumb": "./thumbs/1a6bba143f464441c4d915114a5e6f25.webp"
+  },
+  {
+    "id": "422b42a49be8e8c3968d75f63cbe5fb5",
+    "url": "https://rpp.pe/lima/actualidad/via-expresa-norte-inician-desvios-en-la-avenida-universitaria-por-obra-del-nuevo-corredor-vial-noticia-1654737",
+    "titulo": "Vía Expresa Norte: inician desvíos en la avenida Universitaria por obra del nuevo corredor vial",
+    "fecha": "2025-09-11T17:57:53-05:00",
+    "categoria": "Sin categoría",
+    "file": "./articles/noticia_20250912134439_422b42a49be8e8c3968d75f63cbe5fb5.html",
+    "thumb": "./thumbs/d8ffd49cd31ceb2f7a005a6dbeed4365.webp"
+  },
+  {
+    "id": "13f92bb949bbbbba3c4c4f43f0b7564c",
+    "url": "https://rpp.pe/lima/accidentes/ministerio-publico-abrio-investigacion-contra-chofer-de-bus-que-protagonizo-fatal-accidente-en-la-via-de-evitamiento-noticia-1654792",
+    "titulo": "Ministerio Público abrió investigación contra chofer de bus que protagonizó fatal accidente en la Vía de Evitamiento",
+    "fecha": "2025-09-12T05:15:07-05:00",
+    "categoria": "Sin categoría",
+    "file": "./articles/noticia_20250912134438_13f92bb949bbbbba3c4c4f43f0b7564c.html",
+    "thumb": "./thumbs/5e82f8386de02e14e05475c20741ca27.webp"
+  },
+  {
+    "id": "2d05b16b03ccda4b0024ca701ad1165b",
+    "url": "https://rpp.pe/lima/policiales/puente-piedra-sereno-fue-baleado-por-delincuentes-durante-persecucion-noticia-1654797",
+    "titulo": "Sereno fue baleado por delincuentes durante persecución por las calles de Puente Piedra",
+    "fecha": "2025-09-12T06:00:43-05:00",
+    "categoria": "Sin categoría",
+    "file": "./articles/noticia_20250912134436_2d05b16b03ccda4b0024ca701ad1165b.html",
+    "thumb": "./thumbs/6b3579efa3f1f05a92dba6a460520d14.webp"
+  },
+  {
+    "id": "8f405ac0924a3c534fcfb1900323bd3c",
+    "url": "https://rpp.pe/lima/policiales/pnp-capturo-a-presuntos-miembros-de-los-facinerosos-de-huanuco-y-recupero-s-60-mil-en-juguetes-de-coleccion-robados-noticia-1654796",
+    "titulo": "PNP capturó a presuntos miembros de 'Los Facinerosos de Huánuco' y recuperó S/ 60 mil en juguetes de colección robados",
+    "fecha": "2025-09-12T07:30:02-05:00",
+    "categoria": "Sin categoría",
+    "file": "./articles/noticia_20250912134435_8f405ac0924a3c534fcfb1900323bd3c.html",
+    "thumb": "./thumbs/7b0f00fbdd8bdbefbbf1d292361e1a76.webp"
+  },
+  {
     "id": "eb75c08daba20f1bd5f85811f8ef73d8",
     "titulo": "Así se sintió el fuerte sismo de magnitud 6.1 en diferentes partes de la capital",
     "fecha": "2025-06-15T12:30:47-05:00",
